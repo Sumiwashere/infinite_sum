@@ -56,3 +56,18 @@
 * japanese stationery 
 * cuddle puddles
 
+</details>
+
+## my song of the month
+
+<iframe 
+    data-testid="embed-iframe" 
+    style="border-radius:12px" 
+    src="https://open.spotify.com/embed/track/1ptwL6lZNLc654XAaHqcHb?utm_source=generator&si=f87726182f2442be" 
+    width="100%" 
+    height="152" 
+    frameBorder="0" 
+    allowfullscreen="" 
+    allow="autoplay; clipboard-write; encrypted-media; fullscreen; picture-in-picture" 
+    loading="lazy"
+ ></iframe>
