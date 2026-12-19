@@ -17,7 +17,7 @@ configuration:
     cdnCaching: true
     typography:
       header: 
-        name: Jacquard 12
+        name: Jacquard 24
         weights: [400]
         includeItalic: false
       body: Syne Mono
@@ -218,8 +218,9 @@ plugins:
     enabled: true
     options:
       links:
-        GitHub: https://github.com/jackyzha0/quartz
-        Discord Community: https://discord.gg/cRFFHYye7t
+        Email: mailto:silogram9@gmail.com
+        LinkedIn: https://www.linkedin.com/in/sumiran-margolis
+        GitHub: https://github.com/Sumiwashere
     layout:
       position: footer
       priority: 50

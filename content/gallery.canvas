@@ -1,0 +1,35 @@
+{
+  "nodes": [
+    {
+      "id": "handsOfTime",
+      "type": "file",
+      "file": "art_graphics/hands_of_time.jpg",
+      "x": 0, "y": 0, "width": 400, "height": 292
+    },
+     {
+      "id": "handsOfTime2",
+      "type": "file",
+      "file": "art_graphics/hands_of_time_2.jpg",
+      "x": -400, "y": -100, "width": 400, "height": 2
+    },
+    {
+      "id": "LCC",
+      "type": "file",
+      "file": "maps_graphics/LCC.jpg",
+      "x": 450, "y": -10, "width": 300, "height": 190
+    },
+    {
+      "id": "EastScot_SC",
+      "type": "file",
+      "file": "maps_graphics/EastScot_SC.jpg",
+      "x": 450, "y": 300, "width": 300, "height": 190
+    },
+     {
+      "id": "salarDeAtacama",
+      "type": "file",
+      "file": "maps_graphics/SalarDeAtacama.png",
+      "x": 800, "y": 100, "width": 200, "height": 300
+    }
+  ],
+  "edges": []
+}
