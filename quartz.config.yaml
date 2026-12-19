@@ -7,7 +7,7 @@ configuration:
   analytics:
     provider: plausible
   locale: en-US
-  baseUrl: infinitesum.github.io
+  baseUrl: sumiwashere.github.io/infinite_sum
   ignorePatterns:
     - private
     - templates
