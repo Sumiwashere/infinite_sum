@@ -17,7 +17,7 @@ configuration:
     cdnCaching: true
     typography:
       header: 
-        name: Jacquard 24
+        name: Syne Tactile
         weights: [400]
         includeItalic: false
       body: Syne Mono
