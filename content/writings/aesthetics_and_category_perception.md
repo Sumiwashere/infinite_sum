@@ -1,4 +1,7 @@
-# an essay I enjoyed writing for my 'Moral and Aesthetic Values' module
+---
+title: Aesthetics and category-perception
+date: 15 March 2026
+---
 
 ## Walton argues that perception of aesthetic properties is ‘category-perception’. Explain, and critically evaluate, what this means for our appreciation of art.
 

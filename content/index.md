@@ -2,7 +2,7 @@
 title: Infinite Sum
 ---
 
-Hi! I'm Sumiran. This is a place for me to showcase [projects](projects.md) I've made, [works in progress](projects.md), and [musings](writing.md) on the wide range of topics that interest me. If anything here piques your interest, please reach out :) 
+Hi! I'm Sumiran. This is a place for me to [showcase](gallery.canvas) [projects](projects.md) I've made, [works in progress](ideas.md), and [musings](writing.md) on the wide range of topics that interest me. If anything here piques your interest, please reach out :) 
 
 Why "Infinite Sum"?
 
